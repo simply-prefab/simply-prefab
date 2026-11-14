@@ -30,7 +30,7 @@ export function getCustomerConfirmationTemplate(bookingData: any): string {
         </p>
         
         <p style="font-size: 14px; color: #666; margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee;">
-          © ${new Date().getFullYear()} SimplyPrefab. All rights reserved.
+          © ${new Date().getFullYear()} Prefabulous Homez LLP. All rights reserved.
         </p>
       </div>
     </body>
@@ -140,7 +140,7 @@ export function getCalendarInviteEmailTemplate(bookingData: any): string {
         
         <div style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee; text-align: center; color: #888; font-size: 14px;">
           <p>Questions? Contact us at ${RESEND_CONFIG.TEAM_EMAIL}</p>
-          <p>© ${new Date().getFullYear()} SimplyPrefab. All rights reserved.</p>
+          <p>© ${new Date().getFullYear()} Prefabulous Homez LLP. All rights reserved.</p>
         </div>
       </div>
     </body>
@@ -171,7 +171,7 @@ export function getCustomerPaymentTemplate(orderData: any): string {
         
         <p style="font-size: 14px; color: #666; margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee;">
           Thank you for choosing SimplyPrefab!<br/>
-          © ${new Date().getFullYear()} SimplyPrefab. All rights reserved.
+          © ${new Date().getFullYear()} Prefabulous Homez LLP. All rights reserved.
         </p>
       </div>
     </body>

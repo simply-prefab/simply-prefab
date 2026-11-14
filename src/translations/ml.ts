@@ -1245,7 +1245,7 @@ export const mlTranslations = {
         address: "2 കല്ലാങ്ങ് അവന്യൂ, #05-08, Ct Hub, സിംഗപ്പൂർ, 339407"
       }
     },
-    copyright: "© 2024 SimplyPrefab. എല്ലാ അവകാശങ്ങളും സംരക്ഷിച്ചിരിക്കുന്നു.",
+    copyright: "© 2024 Prefabulous Homez LLP. എല്ലാ അവകാശങ്ങളും സംരക്ഷിച്ചിരിക്കുന്നു.",
     privacy: "പ്രൈവസി പോളിസി",
     terms: "സേവന നിബന്ധനകൾ"
   },

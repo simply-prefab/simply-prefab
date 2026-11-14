@@ -12,7 +12,7 @@ const getEnvVar = (key: string, fallback: string = ''): string => {
 export const CONFIG = {
   // Resend Email Configuration (Primary)
   RESEND: {
-    API_KEY: getEnvVar('REACT_APP_RESEND_API_KEY', 're_DgNLjkPf_aNoU8k6JsESkL3zeVhb3tqZ3'),
+    API_KEY: getEnvVar('REACT_APP_RESEND_API_KEY', ''),
     FROM_EMAIL: getEnvVar('REACT_APP_FROM_EMAIL', 'tosayyad@gmail.com'),
     FROM_NAME: getEnvVar('REACT_APP_FROM_NAME', 'SimplyPrefab'),
     TEAM_EMAIL: getEnvVar('REACT_APP_TEAM_EMAIL', 'rafisayyad01@gmail.com'),
@@ -46,7 +46,7 @@ RAZORPAY: {
     ACCESS_TOKEN: getEnvVar('REACT_APP_WHATSAPP_ACCESS_TOKEN', 'YOUR_WHATSAPP_ACCESS_TOKEN'),
     PHONE_NUMBER_ID: getEnvVar('REACT_APP_WHATSAPP_PHONE_NUMBER_ID', 'YOUR_PHONE_NUMBER_ID'),
     API_ENDPOINT: getEnvVar('REACT_APP_WHATSAPP_API_ENDPOINT', 'https://graph.facebook.com/v18.0/YOUR_PHONE_NUMBER_ID/messages'),
-    TEAM_NUMBER: getEnvVar('REACT_APP_WHATSAPP_TEAM_NUMBER', '918179601941'), // Replace with actual team WhatsApp number
+    TEAM_NUMBER: getEnvVar('REACT_APP_WHATSAPP_TEAM_NUMBER', '916366823426'), // Replace with actual team WhatsApp number
     WEBHOOK_VERIFY_TOKEN: getEnvVar('REACT_APP_WHATSAPP_WEBHOOK_TOKEN', 'YOUR_WEBHOOK_VERIFY_TOKEN')
   },
 
@@ -108,7 +108,7 @@ export const validateConfig = () => {
     console.log('Environment:', { isDevelopment, isProduction });
     
     // Check Resend configuration
-    if (!CONFIG.RESEND.API_KEY || CONFIG.RESEND.API_KEY === 're_DgNLjkPf_aNoU8k6JsESkL3zeVhb3tqZ3') {
+    if (!CONFIG.RESEND.API_KEY) {
       console.info('📧 Development Mode: Emails will be mocked (Resend not configured)');
     } else {
       console.log('✅ Resend configured');
@@ -134,7 +134,7 @@ export const validateConfig = () => {
   }
 
   // In production mode, we require all services to be configured
-  if (!CONFIG.RESEND.API_KEY || CONFIG.RESEND.API_KEY === 're_DgNLjkPf_aNoU8k6JsESkL3zeVhb3tqZ3') {
+  if (!CONFIG.RESEND.API_KEY) {
     errors.push('Resend API key is not configured');
   }
 

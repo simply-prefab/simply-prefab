@@ -8,7 +8,7 @@ import { CONFIG } from '@/utils/config';
 
 const WhatsAppWidget = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const whatsappNumber = CONFIG.WHATSAPP.TEAM_NUMBER || "918179601941";
+  const whatsappNumber = CONFIG.WHATSAPP.TEAM_NUMBER || "916366823426";
   
   const handleWhatsAppChat = () => {
     const message = "Hello! I'm interested in SimplyPrefab's paid services. Can you help me?";

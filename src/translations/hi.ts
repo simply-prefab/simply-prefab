@@ -1225,7 +1225,7 @@ footer: {
       address: "2 कल्लांग एवेन्यू, #05-08, CT हब, सिंगापुर - 339407"
     }
   },
-  copyright: "© 2024 SimplyPrefab. सर्वाधिकार सुरक्षित।",
+  copyright: "© 2024 Prefabulous Homez LLP. सर्वाधिकार सुरक्षित।",
   privacy: "गोपनीयता नीति",
   terms: "सेवा की शर्तें"
 },

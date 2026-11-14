@@ -1208,7 +1208,7 @@ export const knTranslations = {
         address: "2 ಕಲ್ಲಾಂಗ್ ಅವೆನ್ಯೂ, #05-08, CT ಹಬ್, ಸಿಂಗಾಪುರ, 339407"
       }
     },
-    copyright: "© 2024 SimplyPrefab. ಎಲ್ಲಾ ಹಕ್ಕುಗಳು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.",
+    copyright: "© 2024 Prefabulous Homez LLP. ಎಲ್ಲಾ ಹಕ್ಕುಗಳು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.",
     privacy: "ಗೌಪ್ಯತಾ ನೀತಿ",
     terms: "ಸೇವಾ ನಿಯಮಗಳು"
   },

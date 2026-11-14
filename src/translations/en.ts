@@ -1205,7 +1205,7 @@ export const enTranslations = {
         address: "2 Kallang Avenue, #05-08, Ct Hub, Singapore, 339407"
       }
     },
-    copyright: "© 2024 SimplyPrefab. All rights reserved.",
+    copyright: "© 2024 Prefabulous Homez LLP. All rights reserved.",
     privacy: "Privacy Policy",
     terms: "Terms of Service"
   },
