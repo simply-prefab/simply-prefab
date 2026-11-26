@@ -1,7 +1,8 @@
 import { Resend } from 'resend';
 import { CONFIG } from '../utils/config';
 
-const resend = new Resend(CONFIG.RESEND.API_KEY);
+let resendClient: Resend | null = null;
+const getResend = () => (resendClient ??= new Resend(CONFIG.RESEND.API_KEY));
 
 interface EmailData {
   to: string;
@@ -24,7 +25,7 @@ export const EmailService = {
   async sendEmail(data: EmailData) {
     try {
       const { to, subject, html, from = 'onboarding@resend.dev' } = data;
-      const response = await resend.emails.send({
+      const response = await getResend().emails.send({
         from,
         to,
         subject,
@@ -63,7 +64,7 @@ END:VCALENDAR`;
     // Send email with calendar attachment
     try {
       for (const attendee of attendees) {
-        await resend.emails.send({
+        await getResend().emails.send({
           from: 'calendar@simpleprefab.com',
           to: attendee,
           subject: `Calendar Invite: ${subject}`,
