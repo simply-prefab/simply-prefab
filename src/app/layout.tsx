@@ -71,6 +71,14 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en-IN">
+      <head>
+        <script
+          id="aisensy-tracking"
+          dangerouslySetInnerHTML={{
+            __html: `window.AisensyConfig={baseUrl:'https://backend.aisensy.com'};!function(a,i,s,e){a.Aisensy=a.Aisensy||{q:[],init:function(){this.q.push(['init'].concat([].slice.call(arguments)))},track:function(){this.q.push(['track'].concat([].slice.call(arguments)))}};var d=i.createElement(s);d.async=1;d.src=e;var f=i.getElementsByTagName(s)[0];f.parentNode.insertBefore(d,f);}(window,document,'script','https://d1fviw7lxswn81.cloudfront.net/system/aisensy.min.js');Aisensy.init('SIG-HXOX6ZMGQ2');`,
+          }}
+        />
+      </head>
       <body>
         <script
           type="application/ld+json"
