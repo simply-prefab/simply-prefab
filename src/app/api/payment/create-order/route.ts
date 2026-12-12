@@ -21,24 +21,39 @@ if (!getApps().length) {
 // Get Firestore instance from Admin SDK
 const adminDb = getFirestore();
 
+// Fees in rupees, decided on the server. The browser never sets the amount.
+// Keep in sync with PAYMENT_CONFIG.consultationFee in src/utils/paymentGateway.ts
+const CONSULTATION_FEES: Record<string, number> = {
+  'expert-consultation': 6000,
+};
+
 export async function POST(request: NextRequest) {
   try {
+    const keyId = process.env.RAZORPAY_KEY_ID;
+    const keySecret = process.env.RAZORPAY_KEY_SECRET;
+    if (!keyId || !keySecret) {
+      console.error('❌ Razorpay env vars missing');
+      return NextResponse.json({ error: 'Razorpay not configured' }, { status: 500 });
+    }
+
     // Initialize Razorpay
-    const razorpay = new Razorpay({
-      key_id: process.env.RAZORPAY_KEY_ID!,
-      key_secret: process.env.RAZORPAY_KEY_SECRET!,
-    });
+    const razorpay = new Razorpay({ key_id: keyId, key_secret: keySecret });
 
     const body = await request.json();
-    const { amount, currency, receipt, notes } = body;
+    const { receipt, notes } = body;
+    const consultationType = notes?.consultationType || 'expert-consultation';
+    const fee = CONSULTATION_FEES[consultationType];
 
     // Validate input
-    if (!amount || !currency || !receipt) {
+    if (!receipt || !fee) {
       return NextResponse.json(
-        { error: 'Missing required fields: amount, currency, receipt' },
+        { error: 'Missing receipt or unknown consultation type' },
         { status: 400 }
       );
     }
+
+    const amount = fee * 100; // paise
+    const currency = 'INR';
 
     console.log('💳 Creating Razorpay order:', { amount, currency, receipt });
 
@@ -77,6 +92,7 @@ export async function POST(request: NextRequest) {
 
     return NextResponse.json({
       id: order.id,
+      key_id: keyId, // public key id for the checkout; matches this order
       entity: order.entity,
       amount: order.amount,
       amount_paid: order.amount_paid,
