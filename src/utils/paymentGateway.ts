@@ -28,6 +28,7 @@ export interface PaymentResult {
 
 export interface RazorpayOrderResponse {
   id: string;
+  key_id?: string;
   entity: string;
   amount: number;
   amount_paid: number;
@@ -135,14 +136,10 @@ export class PaymentGateway {
     paymentDetails: PaymentDetails
   ): Promise<RazorpayOrderResponse | null> {
     try {
-      if (!CONFIG.RAZORPAY.KEY_ID || CONFIG.RAZORPAY.KEY_ID === 'YOUR_RAZORPAY_KEY_ID') {
-        throw new Error('Razorpay API keys not configured');
-      }
-
       console.log('📞 Calling Next.js API: /api/payment/create-order');
 
       const orderData = {
-        amount: paymentDetails.amount * 100, // Convert to paise
+        // Amount is decided by the server from consultationType; not sent from the browser
         currency: paymentDetails.currency,
         receipt: `receipt_${Date.now()}`,
         notes: {
@@ -224,8 +221,15 @@ export class PaymentGateway {
     paymentDetails: PaymentDetails,
     resolve: (result: PaymentResult) => void
   ): void {
+    // Use the key id the server created the order with, so key and order always match
+    const keyId = order.key_id || CONFIG.RAZORPAY.KEY_ID;
+    if (!keyId) {
+      resolve({ success: false, error: 'Razorpay not configured', paymentId: undefined });
+      return;
+    }
+
     const options = {
-      key: CONFIG.RAZORPAY.KEY_ID,
+      key: keyId,
       amount: order.amount,
       currency: order.currency,
       name: CONFIG.APP.NAME,

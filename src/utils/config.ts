@@ -21,12 +21,11 @@ export const CONFIG = {
 
   // Razorpay Payment Gateway Configuration
 RAZORPAY: {
-    // Server-side keys (for API routes) - no prefix
-    KEY_ID: getEnvVar('RAZORPAY_KEY_ID', 'rzp_live_RzPiBKucHDD7Nx'),
-    KEY_SECRET: getEnvVar('RAZORPAY_KEY_SECRET', 'oZN4d9MfwonOFcdV5rkGsIPs'),
-    
-    // Client-side key (for frontend) - with NEXT_PUBLIC_ prefix
-    // PUBLIC_KEY_ID: getEnvVar('NEXT_PUBLIC_RAZORPAY_KEY_ID', ''),
+    // Public key id only. Next.js inlines NEXT_PUBLIC_* at build time, so it must be
+    // referenced literally. The checkout normally uses the key id returned by
+    // /api/payment/create-order, which always matches the key that created the order.
+    // The key SECRET must never be in client code: it lives only in server env vars.
+    KEY_ID: process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID || '',
   },
 
   // Alternative Email Services (in case Resend is not available)
@@ -115,11 +114,7 @@ export const validateConfig = () => {
     }
 
     // Check Razorpay configuration
-    if (!CONFIG.RAZORPAY.KEY_ID || CONFIG.RAZORPAY.KEY_ID === 'YOUR_RAZORPAY_KEY_ID') {
-      console.info('💳 Development Mode: Payments will be mocked (Razorpay not configured)');
-    } else {
-      console.log('✅ Razorpay configured');
-    }
+    // Razorpay key id is supplied by /api/payment/create-order at checkout time
 
     // Check WhatsApp configuration
     if (!CONFIG.WHATSAPP.ACCESS_TOKEN || CONFIG.WHATSAPP.ACCESS_TOKEN === 'YOUR_WHATSAPP_ACCESS_TOKEN') {
@@ -136,10 +131,6 @@ export const validateConfig = () => {
   // In production mode, we require all services to be configured
   if (!CONFIG.RESEND.API_KEY) {
     errors.push('Resend API key is not configured');
-  }
-
-  if (!CONFIG.RAZORPAY.KEY_ID || CONFIG.RAZORPAY.KEY_ID === 'YOUR_RAZORPAY_KEY_ID') {
-    errors.push('Razorpay Key ID is not configured');
   }
 
   if (!CONFIG.WHATSAPP.ACCESS_TOKEN || CONFIG.WHATSAPP.ACCESS_TOKEN === 'YOUR_WHATSAPP_ACCESS_TOKEN') {
