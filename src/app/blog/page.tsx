@@ -1,11 +1,14 @@
-import { Metadata } from 'next'
-import BlogPage from '@/pages/BlogPage'
+import { pageMeta } from '@/lib/seo'
+import BlogPage from '@/views/BlogPage'
 
-export const metadata: Metadata = {
-  title: 'Prefab Construction Blog',
-  description:
-    'Guides, costs and tips on prefab and steel structure construction in India from the SimplyPrefab team.',
-  alternates: { canonical: '/blog' },
+// Hidden from search until real articles replace the placeholder posts
+export const metadata = {
+  ...pageMeta(
+  "/blog",
+  "Prefab Construction Blog",
+  "Guides, costs and tips on prefab and steel structure construction in India from the SimplyPrefab team.",
+  ),
+  robots: { index: false, follow: true },
 }
 
 // Force dynamic rendering to access context providers

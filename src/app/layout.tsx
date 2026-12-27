@@ -9,38 +9,37 @@ import { Analytics } from '@vercel/analytics/next'
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.simplyprefab.com'),
   title: {
-    default: 'SimplyPrefab | Prefab & Steel Structure Homes in India',
+    default: 'Prefab & Steel Structure Homes in India | SimplyPrefab',
     template: '%s | SimplyPrefab',
   },
   description:
-    'SimplyPrefab builds turnkey prefab and pre-engineered steel homes, villas, penthouses and commercial buildings across India. ISO certified. Get a free consultation.',
+    'SimplyPrefab builds turnkey prefab and steel structure homes, terrace floors and commercial buildings across India. 100+ projects since 2012. Book now.',
   keywords: [
     'prefab homes India',
     'prefab house Bangalore',
     'prefab house Hyderabad',
     'steel structure house',
     'PEB construction',
-    'LGSF construction',
+    'terrace floor extension',
     'prefab penthouse',
     'modular homes India',
     'turnkey prefab construction',
     'SimplyPrefab',
   ],
   authors: [{ name: 'SimplyPrefab' }],
-  alternates: { canonical: '/' },
   openGraph: {
     type: 'website',
     locale: 'en_IN',
     url: 'https://www.simplyprefab.com',
     siteName: 'SimplyPrefab',
-    title: 'SimplyPrefab | Prefab & Steel Structure Homes in India',
+    title: 'Prefab & Steel Structure Homes in India | SimplyPrefab',
     description:
-      'Turnkey prefab and steel structure homes across India: faster construction, transparent milestone payments, quality-checked work.',
+      'SimplyPrefab builds turnkey prefab and steel structure homes, terrace floors and commercial buildings across India. 100+ projects since 2012. Book now.',
     images: [{ url: '/images/hero/house.jpg', width: 1200, height: 630, alt: 'SimplyPrefab prefab home' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'SimplyPrefab | Prefab & Steel Structure Homes in India',
+    title: 'Prefab & Steel Structure Homes in India | SimplyPrefab',
     description: 'Turnkey prefab and steel structure homes across India.',
     images: ['/images/hero/house.jpg'],
   },
@@ -49,19 +48,48 @@ export const metadata: Metadata = {
 
 
 const organizationJsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'HomeAndConstructionBusiness',
-  name: 'SimplyPrefab',
-  legalName: 'Prefabulous Homez LLP',
-  url: 'https://www.simplyprefab.com',
-  logo: 'https://www.simplyprefab.com/favicon.ico',
-  image: 'https://www.simplyprefab.com/images/hero/house.jpg',
-  email: 'projects@simplyprefab.com',
-  telephone: '+91-81796-01941',
-  areaServed: 'IN',
-  description:
-    'Turnkey prefab and pre-engineered steel structure construction for homes, villas, penthouses and commercial buildings across India.',
-  sameAs: ['https://www.linkedin.com/company/prefabulous-homez-llp'],
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "@id": "https://www.simplyprefab.com/#business",
+  "name": "SimplyPrefab",
+  "legalName": "Prefabulous Homez LLP",
+  "url": "https://www.simplyprefab.com",
+  "logo": "https://www.simplyprefab.com/images/logo.png",
+  "image": "https://www.simplyprefab.com/images/hero/house.jpg",
+  "description": "Turnkey prefab and steel structure construction for homes, terrace floors, penthouses and commercial buildings across India.",
+  "email": "projects@simplyprefab.com",
+  "telephone": "+91-63668-23426",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Apurupa Towers, 3rd Floor, Road No. 36, Jubilee Hills",
+    "addressLocality": "Hyderabad",
+    "addressRegion": "Telangana",
+    "postalCode": "500034",
+    "addressCountry": "IN"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "India"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "opens": "10:00",
+    "closes": "18:00"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/prefabulous-homez-llp/",
+    "https://www.instagram.com/simplyprefab/",
+    "https://www.youtube.com/@simplyprefab/",
+    "https://x.com/simplyprefab"
+  ]
 }
 
 export default function RootLayout({

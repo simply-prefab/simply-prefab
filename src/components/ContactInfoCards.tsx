@@ -23,7 +23,7 @@ export default function ContactInfoCards() {
       title: t('contactPage.headOffice.title'),
       details: [t('contactPage.headOffice.location'), t('contactPage.headOffice.area')],
       action: t('contactPage.headOffice.action'),
-      onClick: () => window.open('https://maps.google.com/?q=2+Kallang+Avenue+05-08+CT+Hub+Singapore', '_blank')
+      onClick: () => window.open('https://maps.google.com/?q=Apurupa+Towers+Road+No+36+Jubilee+Hills+Hyderabad', '_blank')
     },
     {
       icon: Clock,

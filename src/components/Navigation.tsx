@@ -1,7 +1,8 @@
 'use client'
 
-import { ChevronDown, Menu, Phone, X } from 'lucide-react';
+import { ChevronDown, Menu, X } from 'lucide-react';
 import Link from 'next/link';
+import { FaWhatsapp } from 'react-icons/fa';
 import { usePathname } from 'next/navigation';
 import React, { useState } from 'react';
 import { useExpertConsultation } from '@/contexts/ExpertConsultationContext';
@@ -43,7 +44,7 @@ const Navigation = () => {
   const menuItems = [
     { label: t('nav.home'), href: '/' },
     { label: t('nav.about'), href: '/about' },
-    { label: t('nav.services'), href: '/products' },
+    { label: t('nav.services'), href: '/services' },
     {
       label: t('nav.homeModels'),
       href: '/models',
@@ -62,7 +63,6 @@ const Navigation = () => {
       label: t('nav.more'),
       href: '#',
       submenu: [
-        { label: t('nav.blog'), href: '/blog' },
         { label: t('nav.faqs'), href: '/faqs' },
         { label: t('nav.careers'), href: '/careers' },
         { label: t('nav.contact'), href: '/contact' },
@@ -219,14 +219,16 @@ const Navigation = () => {
                 <LanguageSwitcher />
               </div>
               <a
-                href="tel:+918179601941"
+                href="https://wa.me/916366823426"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center gap-1.5 px-3 py-2 text-sm font-semibold whitespace-nowrap rounded-md hover:bg-orange-50"
                 style={{ color: '#1a1a1a' }}
-                aria-label="Call SimplyPrefab"
+                aria-label="WhatsApp SimplyPrefab"
               >
-                <Phone className="h-4 w-4" style={{ color: '#FB921D' }} />
-                <span className="hidden xl:inline">+91 81796 01941</span>
-                <span className="xl:hidden">Call</span>
+                <FaWhatsapp className="h-4 w-4" style={{ color: '#FB921D' }} />
+                <span className="hidden xl:inline">+91 63668 23426</span>
+                <span className="xl:hidden">WhatsApp</span>
               </a>
               <Button
                 onClick={openPopup}
@@ -257,11 +259,13 @@ const Navigation = () => {
                 <LanguageSwitcher />
               </div>
               <a
-                href="tel:+918179601941"
+                href="https://wa.me/916366823426"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="p-2 rounded-md hover:bg-orange-50"
-                aria-label="Call SimplyPrefab"
+                aria-label="WhatsApp SimplyPrefab"
               >
-                <Phone className="h-5 w-5" style={{ color: '#FB921D' }} />
+                <FaWhatsapp className="h-5 w-5" style={{ color: '#FB921D' }} />
               </a>
               <Button
                 variant="ghost"

@@ -1,12 +1,11 @@
-import { Metadata } from 'next'
-import TurnkeyPrefabPage from '@/pages/services/TurnkeyPrefabPage'
+import { pageMeta } from '@/lib/seo'
+import TurnkeyPrefabPage from '@/views/services/TurnkeyPrefabPage'
 
-export const metadata: Metadata = {
-  title: 'Turnkey Prefab House Construction in India',
-  description:
-    'End-to-end turnkey prefab and steel structure home construction: design, approvals support, structure, finishing and handover by SimplyPrefab.',
-  alternates: { canonical: '/services/turnkey-prefab' },
-}
+export const metadata = pageMeta(
+  "/services/turnkey-prefab",
+  "Turnkey Prefab House Construction in India",
+  "Turnkey prefab construction from steel structure to finishing: walls, roof, waterproofing, doors, windows, electrical, plumbing, tiles and painting.",
+)
 
 // Force dynamic rendering to access context providers
 export const dynamic = 'force-dynamic'

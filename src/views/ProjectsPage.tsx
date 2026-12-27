@@ -720,7 +720,7 @@ export default function ProjectsPage() {
       category: "commercial",
       location: t('projectsPage.projects.34.location'),
       completedDate: t('projectsPage.projects.34.completedDate'),
-      area: t('projectsPage.projects.34.area'),
+      area: '6,000 sq ft',
       units: t('projectsPage.projects.34.units'),
       description: t('projectsPage.projects.34.description'),
       videoData: { src: "https://www.youtube.com/shorts/QYj_CndCGi4" },

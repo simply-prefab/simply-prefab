@@ -56,7 +56,6 @@ export default function AboutPage() {
 
   const timeline = [
     { year: '2012', event: t('about.timeline.2012') },
-    { year: '2016', event: t('about.timeline.2016') },
     { year: '2018', event: t('about.timeline.2018') },
     { year: '2020', event: t('about.timeline.2020') },
     { year: '2022', event: t('about.timeline.2022') },

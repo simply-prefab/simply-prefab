@@ -1,12 +1,11 @@
-import { Metadata } from 'next'
-import AllModelsPage from '@/pages/AllModelsPage'
+import { pageMeta } from '@/lib/seo'
+import AllModelsPage from '@/views/AllModelsPage'
 
-export const metadata: Metadata = {
-  title: 'Prefab Home Models & Prices',
-  description:
-    'Browse SimplyPrefab prefab home models from 600 to 2200 sq ft with starting prices, floor plans and 3D views.',
-  alternates: { canonical: '/models' },
-}
+export const metadata = pageMeta(
+  "/models",
+  "Prefab Home Models & Prices",
+  "Browse SimplyPrefab prefab home models from 600 to 2200 sq ft with starting prices, floor plans and 3D views.",
+)
 export const dynamic = 'force-dynamic'
 export default function Page() {
   return <AllModelsPage />

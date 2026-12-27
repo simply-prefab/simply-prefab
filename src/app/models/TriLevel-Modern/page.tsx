@@ -1,12 +1,11 @@
-import { Metadata } from 'next'
-import TriLevelModern from '@/pages/models/TriLevelModern'
+import { pageMeta } from '@/lib/seo'
+import TriLevelModern from '@/views/models/TriLevelModern'
 
-export const metadata: Metadata = {
-  title: 'TriLevel Modern Prefab Villa',
-  description:
-    'Modern tri-level prefab villa. See specifications, floor plans and starting price.',
-  alternates: { canonical: '/models/TriLevel-Modern' },
-}
+export const metadata = pageMeta(
+  "/models/TriLevel-Modern",
+  "TriLevel Modern Prefab Villa",
+  "Modern tri-level prefab villa. See specifications, floor plans and starting price.",
+)
 
 export default function Page() {
   return <TriLevelModern />

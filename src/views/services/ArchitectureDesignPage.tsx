@@ -293,13 +293,13 @@ export default function ArchitectureDesignPage() {
                     className="text-2xl font-bold"
                     style={{ color: '#FB921D' }}
                   >
-                    200+
+                    100+
                   </div>
                   <div 
                     className="text-sm"
                     style={{ color: '#666' }}
                   >
-                    {t('architectureDesign.stats.projectsDesigned')}
+                    Projects Completed
                   </div>
                 </div>
                 <div className="text-center">
@@ -307,13 +307,13 @@ export default function ArchitectureDesignPage() {
                     className="text-2xl font-bold"
                     style={{ color: '#FB921D' }}
                   >
-                    15+
+                    2012
                   </div>
                   <div 
                     className="text-sm"
                     style={{ color: '#666' }}
                   >
-                    {t('architectureDesign.stats.awardsWon')}
+                    Working Since
                   </div>
                 </div>
                 <div className="text-center">
@@ -321,13 +321,13 @@ export default function ArchitectureDesignPage() {
                     className="text-2xl font-bold"
                     style={{ color: '#FB921D' }}
                   >
-                    100%
+                    2D &amp; 3D
                   </div>
                   <div 
                     className="text-sm"
                     style={{ color: '#666' }}
                   >
-                    {t('architectureDesign.stats.clientSatisfaction')}
+                    Floor Plans and Elevations
                   </div>
                 </div>
               </div>
@@ -929,10 +929,8 @@ export default function ArchitectureDesignPage() {
               </p>
               <div className="grid grid-cols-2 gap-6">
                 {[
-                  { icon: Users, number: '15+', label: t('architectureDesign.team.stats.professionals') },
-                  { icon: Award, number: '20+', label: t('architectureDesign.team.stats.experience') },
-                  { icon: Building, number: '200+', label: t('architectureDesign.team.stats.projectsCompleted') },
-                  { icon: Star, number: '15+', label: t('architectureDesign.team.stats.designAwards') }
+                  { icon: Building, number: '100+', label: 'Projects Completed' },
+                  { icon: Award, number: '2012', label: 'Working Since' }
                 ].map((stat, index) => (
                   <Card 
                     key={index}

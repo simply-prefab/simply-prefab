@@ -21,6 +21,13 @@ const translations = {
 
 export type SupportedLanguage = keyof typeof translations;
 
+// Looks up `services.<key>` and returns the original key when that is missing too
+const resolveServiceKey = (translations: any, key: string, params?: Record<string, string>): string => {
+  const serviceKey = `services.${key}`;
+  const value = getNestedTranslation(translations, serviceKey, params);
+  return value === serviceKey ? key : value;
+};
+
 // Helper function to get nested translation values with parameter replacement
 const getNestedTranslation = (translations: any, key: string, params?: Record<string, string>): string => {
   const keys = key.split('.');
@@ -30,7 +37,10 @@ const getNestedTranslation = (translations: any, key: string, params?: Record<st
     if (result && typeof result === 'object' && k in result) {
       result = result[k];
     } else {
-      return key; // Return the key if translation not found
+      // Service pages keep their full text under `services.*`
+      return key.startsWith('services.')
+        ? key
+        : resolveServiceKey(translations, key, params);
     }
   }
   

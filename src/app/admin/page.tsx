@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { onAuthStateChanged } from 'firebase/auth';
 import { auth } from '@/config/firebase.config';
-import AdminDashboard from '@/pages/AdminDashboard';
+import AdminDashboard from '@/views/AdminDashboard';
 import { Loader2 } from 'lucide-react';
 
 export const dynamic = 'force-dynamic';

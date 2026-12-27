@@ -11,6 +11,13 @@ const nextConfig: NextConfig = {
   // Skip static page generation errors
   output: 'standalone', // or remove this line for default
 
+  async redirects() {
+    return [
+      { source: '/services/turnkey-prefab-construction', destination: '/services/turnkey-prefab', permanent: true },
+      { source: '/services/water-proofing', destination: '/services/waterproofing', permanent: true },
+    ];
+  },
+
   // Image optimization
   images: {
     remotePatterns: [

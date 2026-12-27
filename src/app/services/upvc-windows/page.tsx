@@ -1,12 +1,11 @@
-import { Metadata } from 'next'
-import UPVCWindowsPage from '@/pages/services/UPVCWindowsPage'
+import { pageMeta } from '@/lib/seo'
+import UPVCWindowsPage from '@/views/services/UPVCWindowsPage'
 
-export const metadata: Metadata = {
-  title: 'UPVC Windows & Doors',
-  description:
-    'Energy-efficient UPVC windows and doors supplied and installed by SimplyPrefab.',
-  alternates: { canonical: '/services/upvc-windows' },
-}
+export const metadata = pageMeta(
+  "/services/upvc-windows",
+  "UPVC Windows & Doors",
+  "Energy-efficient UPVC windows and doors supplied and installed by SimplyPrefab.",
+)
 
 // Force dynamic rendering to access context providers
 export const dynamic = 'force-dynamic'

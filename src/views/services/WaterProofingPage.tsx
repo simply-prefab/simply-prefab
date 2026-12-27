@@ -2,123 +2,152 @@
 
 import React from 'react';
 import { motion } from 'motion/react';
-import { Card, CardContent } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
-import { Button } from '@/components/ui/button';
+import { Card, CardContent } from '../../components/ui/card';
+import { Badge } from '../../components/ui/badge';
+import { Button } from '../../components/ui/button';
 import Link from 'next/link';
-import { ImageWithFallback } from '@/components/figma/ImageWithFallback';
-import { useExpertConsultation } from '@/contexts/ExpertConsultationContext';
-import { useLanguage } from '@/contexts/LanguageContext';
+import { ImageWithFallback } from '../../components/figma/ImageWithFallback';
+import { useExpertConsultation } from '../../contexts/ExpertConsultationContext';
+import { useLanguage } from '../../contexts/LanguageContext';
 import { 
-  Home, 
+  Droplets, 
+  Shield, 
   Clock, 
-  IndianRupee, 
+  Award, 
   ArrowRight, 
-  Users, 
-  Shield,
-  Award,
-  Building,
+  Umbrella,
+  Home,
+  CheckCircle2,
   Zap,
-  Palette,
-  Factory,
-  Leaf
+  Users,
+  Building,
+  Layers,
+  PaintBucket
 } from 'lucide-react';
 
-const TurnkeyPrefabPage = () => {
+const WaterProofingPage = () => {
   const { t } = useLanguage();
   const { openPopup } = useExpertConsultation();
 
-  const coreFeatures = [
+  const solutions = [
     {
-      icon: Palette,
-      title: t('turnkeyPrefab.coreFeatures.design.title'),
-      description: t('turnkeyPrefab.coreFeatures.design.description'),
-      emoji: '🎨'
+      icon: Layers,
+      title: t('waterproofing.solutions.foundation.title'),
+      description: t('waterproofing.solutions.foundation.description'),
+      image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiYXNlbWVudCUyMHdhdGVycHJvb2Zpbmd8ZW58MXx8fHwxNzU2OTkyNjA4fDA&ixlib=rb-4.1.0&q=80&w=1080"
     },
     {
-      icon: Factory,
-      title: t('turnkeyPrefab.coreFeatures.manufacturing.title'),
-      description: t('turnkeyPrefab.coreFeatures.manufacturing.description'),
-      emoji: '🏭'
+      icon: Home,
+      title: t('waterproofing.solutions.roof.title'),
+      description: t('waterproofing.solutions.roof.description'),
+      image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyb29mJTIwd2F0ZXJwcm9vZmluZ3xlbnwxfHx8fDE3NTY5OTI2MDh8MA&ixlib=rb-4.1.0&q=80&w=1080"
     },
     {
-      icon: Zap,
-      title: t('turnkeyPrefab.coreFeatures.assembly.title'),
-      description: t('turnkeyPrefab.coreFeatures.assembly.description'),
-      emoji: '⚡'
+      icon: Building,
+      title: t('waterproofing.solutions.exteriorWall.title'),
+      description: t('waterproofing.solutions.exteriorWall.description'),
+      image: "https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3YXRlcnByb29maW5nJTIwc29sdXRpb24lMjBob21lfGVufDF8fHx8MTc1Njk5MjYwOHww&ixlib=rb-4.1.0&q=80&w=1080"
     },
     {
-      icon: IndianRupee,
-      title: t('turnkeyPrefab.coreFeatures.costEfficiency.title'),
-      description: t('turnkeyPrefab.coreFeatures.costEfficiency.description'),
-      emoji: '💰'
+      icon: PaintBucket,
+      title: t('waterproofing.solutions.interior.title'),
+      description: t('waterproofing.solutions.interior.description'),
+      image: "https://images.unsplash.com/photo-1620626011761-996317b8d101?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiYXRocm9vbSUyMHdhdGVycHJvb2Zpbmd8ZW58MXx8fHwxNzU2OTkyNjA4fDA&ixlib=rb-4.1.0&q=80&w=1080"
     },
     {
-      icon: Leaf,
-      title: t('turnkeyPrefab.coreFeatures.sustainability.title'),
-      description: t('turnkeyPrefab.coreFeatures.sustainability.description'),
-      emoji: '🌱'
+      icon: Shield,
+      title: t('waterproofing.solutions.basement.title'),
+      description: t('waterproofing.solutions.basement.description'),
+      image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiYXNlbWVudCUyMHdhdGVycHJvb2Zpbmd8ZW58MXx8fHwxNzU2OTkyNjA4fDA&ixlib=rb-4.1.0&q=80&w=1080"
     }
   ];
 
   const features = [
     {
-      icon: Building,
-      title: t('turnkeyPrefab.features.completeSolution.title'),
-      description: t('turnkeyPrefab.features.completeSolution.description')
-    },
-    {
-      icon: Clock,
-      title: t('turnkeyPrefab.features.fasterDelivery.title'),
-      description: t('turnkeyPrefab.features.fasterDelivery.description')
-    },
-    {
-      icon: IndianRupee,
-      title: t('turnkeyPrefab.features.fixedPrice.title'),
-      description: t('turnkeyPrefab.features.fixedPrice.description')
-    },
-    {
       icon: Shield,
-      title: t('turnkeyPrefab.features.warranty.title'),
-      description: t('turnkeyPrefab.features.warranty.description')
+      title: t('waterproofing.features.warranty.title'),
+      description: t('waterproofing.features.warranty.description')
     },
     {
-      icon: Users,
-      title: t('turnkeyPrefab.features.projectManagement.title'),
-      description: t('turnkeyPrefab.features.projectManagement.description')
+      icon: Zap,
+      title: t('waterproofing.features.quickApplication.title'),
+      description: t('waterproofing.features.quickApplication.description')
     },
     {
       icon: Award,
-      title: t('turnkeyPrefab.features.qualityCertified.title'),
-      description: t('turnkeyPrefab.features.qualityCertified.description')
+      title: t('waterproofing.features.premiumMaterials.title'),
+      description: t('waterproofing.features.premiumMaterials.description')
+    },
+    {
+      icon: Users,
+      title: t('waterproofing.features.expertInstallation.title'),
+      description: t('waterproofing.features.expertInstallation.description')
+    },
+    {
+      icon: CheckCircle2,
+      title: t('waterproofing.features.qualityTested.title'),
+      description: t('waterproofing.features.qualityTested.description')
+    },
+    {
+      icon: Clock,
+      title: t('waterproofing.features.preventiveSolutions.title'),
+      description: t('waterproofing.features.preventiveSolutions.description')
     }
   ];
 
   const process = [
     {
       step: "01",
-      title: t('turnkeyPrefab.process.consultation.title'),
-      description: t('turnkeyPrefab.process.consultation.description')
+      title: t('waterproofing.process.assessment.title'),
+      description: t('waterproofing.process.assessment.description')
     },
     {
       step: "02", 
-      title: t('turnkeyPrefab.process.sitePreparation.title'),
-      description: t('turnkeyPrefab.process.sitePreparation.description')
+      title: t('waterproofing.process.design.title'),
+      description: t('waterproofing.process.design.description')
     },
     {
       step: "03",
-      title: t('turnkeyPrefab.process.manufacturing.title'),
-      description: t('turnkeyPrefab.process.manufacturing.description')
+      title: t('waterproofing.process.preparation.title'),
+      description: t('waterproofing.process.preparation.description')
     },
     {
       step: "04",
-      title: t('turnkeyPrefab.process.installation.title'),
-      description: t('turnkeyPrefab.process.installation.description')
+      title: t('waterproofing.process.application.title'),
+      description: t('waterproofing.process.application.description')
     },
     {
       step: "05",
-      title: t('turnkeyPrefab.process.finishing.title'),
-      description: t('turnkeyPrefab.process.finishing.description')
+      title: t('waterproofing.process.testing.title'),
+      description: t('waterproofing.process.testing.description')
+    }
+  ];
+
+  const teamRoles = [
+    { 
+      title: t('waterproofing.team.architects.title'), 
+      desc: t('waterproofing.team.architects.description') 
+    },
+    { 
+      title: t('waterproofing.team.builders.title'), 
+      desc: t('waterproofing.team.builders.description') 
+    },
+    { 
+      title: t('waterproofing.team.designers.title'), 
+      desc: t('waterproofing.team.designers.description') 
+    }
+  ];
+
+  const stats = [
+    { 
+      number: t('waterproofing.stats.homesProtected.number'), 
+      label: t('waterproofing.stats.homesProtected.label'), 
+      icon: Home 
+    },
+    { 
+      number: t('waterproofing.stats.warranty.number'), 
+      label: t('waterproofing.stats.warranty.label'), 
+      icon: Shield 
     }
   ];
 
@@ -168,25 +197,26 @@ const TurnkeyPrefabPage = () => {
                   color: 'white'
                 }}
               >
-                {t('turnkeyPrefab.badge')}
+                {t('waterproofing.hero.badge')}
               </Badge>
               <h1 
                 className="text-4xl md:text-6xl font-bold"
                 style={{ color: '#1a1a1a' }}
               >
-                {t('turnkeyPrefab.heroTitle')}
+                {t('waterproofing.hero.title.line1')}
                 <span 
                   className="block"
                   style={{ color: '#FB921D' }}
                 >
-                  {t('turnkeyPrefab.heroTitleHighlight')}
+                  {t('waterproofing.hero.title.line2')}
                 </span>
+                {t('waterproofing.hero.title.line3')}
               </h1>
               <p 
                 className="text-xl leading-relaxed"
                 style={{ color: '#666' }}
               >
-                {t('turnkeyPrefab.heroDescription')}
+                {t('waterproofing.hero.description')}
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button 
@@ -202,20 +232,20 @@ const TurnkeyPrefabPage = () => {
                     width: '100%'
                   }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLElement).style.backgroundColor = '#E67E0F';
-                    (e.currentTarget as HTMLElement).style.borderColor = '#E67E0F';
-                    (e.currentTarget as HTMLElement).style.transform = 'translateY(-2px)';
-                    (e.currentTarget as HTMLElement).style.boxShadow = '0 8px 16px rgba(251, 146, 29, 0.3)';
+                    e.currentTarget.style.backgroundColor = '#E67E0F';
+                    e.currentTarget.style.borderColor = '#E67E0F';
+                    e.currentTarget.style.transform = 'translateY(-2px)';
+                    e.currentTarget.style.boxShadow = '0 8px 16px rgba(251, 146, 29, 0.3)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLElement).style.backgroundColor = '#FB921D';
-                    (e.currentTarget as HTMLElement).style.borderColor = '#FB921D';
-                    (e.currentTarget as HTMLElement).style.transform = 'translateY(0)';
-                    (e.currentTarget as HTMLElement).style.boxShadow = 'none';
+                    e.currentTarget.style.backgroundColor = '#FB921D';
+                    e.currentTarget.style.borderColor = '#FB921D';
+                    e.currentTarget.style.transform = 'translateY(0)';
+                    e.currentTarget.style.boxShadow = 'none';
                   }}
                   onClick={() => openPopup()}
                 >
-                  {t('turnkeyPrefab.cta')}
+                  {t('waterproofing.hero.cta')}
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
               </div>
@@ -229,8 +259,8 @@ const TurnkeyPrefabPage = () => {
             >
               <div className="relative z-10">
                 <ImageWithFallback
-                  src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0dXJua2V5JTIwcHJlZmFiJTIwaG9tZSUyMGNvbnN0cnVjdGlvbnxlbnwxfHx8fDE3NTY5OTI2MDd8MA&ixlib=rb-4.1.0&q=80&w=1080"
-                  alt="Turnkey Prefab Construction"
+                  src="https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3YXRlcnByb29maW5nJTIwc29sdXRpb24lMjBob21lfGVufDF8fHx8MTc1Njk5MjYwOHww&ixlib=rb-4.1.0&q=80&w=1080"
+                  alt={t('waterproofing.hero.imageAlt')}
                   className="w-full h-96 object-cover rounded-2xl shadow-2xl"
                   style={{ border: '3px solid #FB921D' }}
                 />
@@ -248,7 +278,7 @@ const TurnkeyPrefabPage = () => {
         </div>
       </section>
 
-      {/* Core Features Section */}
+      {/* Solutions Grid */}
       <section 
         className="py-20"
         style={{ backgroundColor: 'white' }}
@@ -268,24 +298,24 @@ const TurnkeyPrefabPage = () => {
                 color: 'white'
               }}
             >
-              {t('turnkeyPrefab.coreFeaturesLabel')}
+              {t('waterproofing.solutionsSection.badge')}
             </Badge>
             <h2 
               className="text-4xl md:text-5xl mb-6 font-bold"
               style={{ color: '#1a1a1a' }}
             >
-              {t('turnkeyPrefab.coreFeaturesTitle')}
+              {t('waterproofing.solutionsSection.title')}
             </h2>
             <p 
               className="text-xl max-w-3xl mx-auto"
               style={{ color: '#666' }}
             >
-              {t('turnkeyPrefab.coreFeaturesSubtitle')}
+              {t('waterproofing.solutionsSection.subtitle')}
             </p>
           </motion.div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
-            {coreFeatures.map((feature, index) => (
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {solutions.map((solution, index) => (
               <motion.div
                 key={index}
                 initial={{ opacity: 0, y: 30 }}
@@ -295,7 +325,7 @@ const TurnkeyPrefabPage = () => {
                 whileHover={{ y: -5 }}
               >
                 <Card 
-                  className="h-full border-0 shadow-lg hover:shadow-xl transition-all duration-300"
+                  className="h-full border-0 shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden"
                   style={{
                     backgroundColor: '#FFF5E6',
                     border: '1px solid #FFD0A0'
@@ -309,47 +339,125 @@ const TurnkeyPrefabPage = () => {
                     e.currentTarget.style.transform = 'translateY(0)';
                   }}
                 >
-                  <CardContent className="p-8">
-                    <div className="flex items-center space-x-3 mb-4">
-                      <div
-                        className="p-3 rounded-lg"
+                  <div className="relative h-48">
+                    <ImageWithFallback
+                      src={solution.image}
+                      alt={solution.title}
+                      className="w-full h-full object-cover"
+                    />
+                    <div 
+                      className="absolute inset-0"
+                      style={{
+                        background: 'linear-gradient(to top, rgba(197, 90, 0, 0.7) 0%, transparent 50%)'
+                      }}
+                    />
+                    <div className="absolute bottom-4 left-4">
+                      <div 
+                        className="w-12 h-12 rounded-xl flex items-center justify-center text-white"
                         style={{ backgroundColor: '#FB921D' }}
                       >
-                        <feature.icon className="w-6 h-6 text-white" />
+                        <solution.icon className="h-6 w-6" />
                       </div>
-                      <span className="text-3xl">{feature.emoji}</span>
                     </div>
+                  </div>
+                  <CardContent className="p-6">
                     <h3 
                       className="text-xl mb-3 font-semibold"
                       style={{ color: '#1a1a1a' }}
                     >
-                      {feature.title}
+                      {solution.title}
                     </h3>
                     <p 
                       className="leading-relaxed"
                       style={{ color: '#666' }}
                     >
-                      {feature.description}
+                      {solution.description}
                     </p>
                   </CardContent>
                 </Card>
               </motion.div>
             ))}
           </div>
+        </div>
+      </section>
 
-          <div
-            className="text-center p-8 rounded-lg"
-            style={{
-              backgroundColor: '#FFF5E6',
-              border: '2px solid #FB921D'
-            }}
-          >
-            <p 
-              className="text-lg leading-relaxed"
-              style={{ color: '#1a1a1a' }}
+      {/* Team Approach Section */}
+      <section 
+        className="py-20"
+        style={{ backgroundColor: '#FFF5E6' }}
+      >
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
             >
-              {t('turnkeyPrefab.coreFeaturesConclusion')}
-            </p>
+              <Badge 
+                className="mb-4 px-4 py-2 border-0"
+                style={{
+                  backgroundColor: '#FB921D',
+                  color: 'white'
+                }}
+              >
+                {t('waterproofing.teamSection.badge')}
+              </Badge>
+              <h2 
+                className="text-3xl md:text-4xl mb-6 font-bold"
+                style={{ color: '#1a1a1a' }}
+              >
+                {t('waterproofing.teamSection.title')}
+              </h2>
+              <p 
+                className="text-lg mb-6 leading-relaxed"
+                style={{ color: '#666' }}
+              >
+                {t('waterproofing.teamSection.description')}
+              </p>
+              <div className="space-y-4">
+                {teamRoles.map((team, index) => (
+                  <div 
+                    key={index}
+                    className="flex items-start space-x-3 p-4 rounded-lg"
+                    style={{ backgroundColor: 'white' }}
+                  >
+                    <CheckCircle2 
+                      className="w-6 h-6 flex-shrink-0 mt-1"
+                      style={{ color: '#FB921D' }}
+                    />
+                    <div>
+                      <h4 
+                        className="font-semibold mb-1"
+                        style={{ color: '#1a1a1a' }}
+                      >
+                        {team.title}
+                      </h4>
+                      <p 
+                        className="text-sm"
+                        style={{ color: '#666' }}
+                      >
+                        {team.desc}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, x: 30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+            >
+              <ImageWithFallback
+                src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&h=400&fit=crop"
+                alt={t('waterproofing.teamSection.imageAlt')}
+                className="w-full h-96 object-cover rounded-2xl shadow-2xl"
+                style={{ border: '3px solid #FB921D' }}
+              />
+            </motion.div>
           </div>
         </div>
       </section>
@@ -357,7 +465,7 @@ const TurnkeyPrefabPage = () => {
       {/* Features Section */}
       <section 
         className="py-20"
-        style={{ backgroundColor: '#FFF5E6' }}
+        style={{ backgroundColor: 'white' }}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -374,19 +482,19 @@ const TurnkeyPrefabPage = () => {
                 color: 'white'
               }}
             >
-              {t('turnkeyPrefab.featuresLabel')}
+              {t('waterproofing.featuresSection.badge')}
             </Badge>
             <h2 
               className="text-4xl md:text-5xl mb-6 font-bold"
               style={{ color: '#1a1a1a' }}
             >
-              {t('turnkeyPrefab.featuresTitle')}
+              {t('waterproofing.featuresSection.title')}
             </h2>
             <p 
               className="text-xl max-w-3xl mx-auto"
               style={{ color: '#666' }}
             >
-              {t('turnkeyPrefab.featuresSubtitle')}
+              {t('waterproofing.featuresSection.subtitle')}
             </p>
           </motion.div>
 
@@ -403,7 +511,7 @@ const TurnkeyPrefabPage = () => {
                 <Card 
                   className="h-full border-0 shadow-lg hover:shadow-xl transition-all duration-300"
                   style={{
-                    backgroundColor: 'white',
+                    backgroundColor: '#FFF5E6',
                     border: '1px solid #FFD0A0'
                   }}
                   onMouseEnter={(e) => {
@@ -445,7 +553,7 @@ const TurnkeyPrefabPage = () => {
       {/* Process Section */}
       <section 
         className="py-20"
-        style={{ backgroundColor: '#FFE0C0' }}
+        style={{ backgroundColor: '#FFF5E6' }}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -462,19 +570,19 @@ const TurnkeyPrefabPage = () => {
                 color: 'white'
               }}
             >
-              {t('turnkeyPrefab.processLabel')}
+              {t('waterproofing.processSection.badge')}
             </Badge>
             <h2 
               className="text-4xl md:text-5xl mb-6 font-bold"
               style={{ color: '#1a1a1a' }}
             >
-              {t('turnkeyPrefab.processTitle')}
+              {t('waterproofing.processSection.title')}
             </h2>
             <p 
               className="text-xl max-w-3xl mx-auto"
               style={{ color: '#666' }}
             >
-              {t('turnkeyPrefab.processSubtitle')}
+              {t('waterproofing.processSection.subtitle')}
             </p>
           </motion.div>
 
@@ -541,7 +649,7 @@ const TurnkeyPrefabPage = () => {
       {/* Statistics Section */}
       <section 
         className="py-16"
-        style={{ backgroundColor: 'white' }}
+        style={{ backgroundColor: '#FFE0C0' }}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -555,17 +663,12 @@ const TurnkeyPrefabPage = () => {
               className="text-3xl md:text-4xl mb-6 font-bold"
               style={{ color: '#1a1a1a' }}
             >
-              {t('turnkeyPrefab.statsTitle')}
+              {t('waterproofing.statsSection.title')}
             </h2>
           </motion.div>
           
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-            {[
-              { number: '500+', label: t('turnkeyPrefab.stats.completedProjects'), icon: Building },
-              { number: '98%', label: t('turnkeyPrefab.stats.onTimeDelivery'), icon: Clock },
-              { number: '100%', label: t('turnkeyPrefab.stats.clientSatisfaction'), icon: Award },
-              { number: '10+', label: t('turnkeyPrefab.stats.yearsExperience'), icon: Shield }
-            ].map((stat, index) => (
+          <div className="grid grid-cols-2 gap-8 max-w-3xl mx-auto">
+            {stats.map((stat, index) => (
               <motion.div
                 key={index}
                 initial={{ opacity: 0, scale: 0.8 }}
@@ -577,7 +680,7 @@ const TurnkeyPrefabPage = () => {
                 <Card 
                   className="p-6 border-0 hover:shadow-lg transition-all duration-300"
                   style={{
-                    backgroundColor: '#FFF5E6',
+                    backgroundColor: 'white',
                     border: '1px solid #FFD0A0'
                   }}
                   onMouseEnter={(e) => {
@@ -627,13 +730,13 @@ const TurnkeyPrefabPage = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-5xl mb-6 font-bold">
-              {t('turnkeyPrefab.finalCta.title')}
+              {t('waterproofing.cta.title')}
             </h2>
             <p 
               className="text-xl mb-8 leading-relaxed"
               style={{ color: 'rgba(255, 255, 255, 0.9)' }}
             >
-              {t('turnkeyPrefab.finalCta.description')}
+              {t('waterproofing.cta.description')}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button 
@@ -648,21 +751,21 @@ const TurnkeyPrefabPage = () => {
                   alignItems: 'center'
                 }}
                 onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLElement).style.backgroundColor = 'rgba(255, 255, 255, 0.9)';
-                  (e.currentTarget as HTMLElement).style.transform = 'translateY(-2px)';
-                  (e.currentTarget as HTMLElement).style.boxShadow = '0 8px 16px rgba(0, 0, 0, 0.2)';
+                  e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.9)';
+                  e.currentTarget.style.transform = 'translateY(-2px)';
+                  e.currentTarget.style.boxShadow = '0 8px 16px rgba(0, 0, 0, 0.2)';
                 }}
                 onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLElement).style.backgroundColor = 'white';
-                  (e.currentTarget as HTMLElement).style.transform = 'translateY(0)';
-                  (e.currentTarget as HTMLElement).style.boxShadow = 'none';
+                  e.currentTarget.style.backgroundColor = 'white';
+                  e.currentTarget.style.transform = 'translateY(0)';
+                  e.currentTarget.style.boxShadow = 'none';
                 }}
                 onClick={() => openPopup()}
               >
-                {t('turnkeyPrefab.finalCta.startProject')}
+                {t('waterproofing.cta.primaryButton')}
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
-              <Link href="/price-analysis">
+              <Link href="/services">
                 <Button 
                   size="lg" 
                   variant="outline" 
@@ -676,17 +779,17 @@ const TurnkeyPrefabPage = () => {
                     alignItems: 'center'
                   }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLElement).style.backgroundColor = 'white';
-                    (e.currentTarget as HTMLElement).style.color = '#1a1a1a';
-                    (e.currentTarget as HTMLElement).style.transform = 'translateY(-2px)';
+                    e.currentTarget.style.backgroundColor = 'white';
+                    e.currentTarget.style.color = '#1a1a1a';
+                    e.currentTarget.style.transform = 'translateY(-2px)';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLElement).style.backgroundColor = 'transparent';
-                    (e.currentTarget as HTMLElement).style.color = 'white';
-                    (e.currentTarget as HTMLElement).style.transform = 'translateY(0)';
+                    e.currentTarget.style.backgroundColor = 'transparent';
+                    e.currentTarget.style.color = 'white';
+                    e.currentTarget.style.transform = 'translateY(0)';
                   }}
                 >
-                  {t('turnkeyPrefab.finalCta.getPriceEstimate')}
+                  {t('waterproofing.cta.secondaryButton')}
                 </Button>
               </Link>
             </div>
@@ -697,4 +800,4 @@ const TurnkeyPrefabPage = () => {
   );
 };
 
-export default TurnkeyPrefabPage;
+export default WaterProofingPage;
