@@ -14,6 +14,7 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: '/services/turnkey-prefab-construction', destination: '/services/turnkey-prefab', permanent: true },
+      { source: '/blog', destination: '/faqs', permanent: false },
       { source: '/services/water-proofing', destination: '/services/waterproofing', permanent: true },
     ];
   },
