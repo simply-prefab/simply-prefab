@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next'
+import { blogPosts } from '@/data/blogPosts'
 import { products } from '@/data/products'
 
 const BASE = 'https://www.simplyprefab.com'
@@ -26,6 +27,7 @@ const routes = [
   '/projects',
   '/price-analysis',
   '/faqs',
+  '/blog',
   '/careers',
   '/contact',
   '/privacy-policy',
@@ -39,6 +41,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${BASE}${path}`,
       changeFrequency: 'monthly' as const,
       priority: path === '' ? 1 : path.startsWith('/services') || path.startsWith('/models') ? 0.8 : 0.6,
+    })),
+    ...blogPosts.map((post) => ({
+      url: `${BASE}/blog/${post.slug}`,
+      lastModified: post.updated ?? post.published,
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
     })),
     ...products.map((p) => ({
       url: `${BASE}/products/${p.id}`,

@@ -35,6 +35,7 @@ const Footer = () => {
       { label: t('footer.services.support'), href: "/faqs" }
     ],
     [t('footer.resources.title')]: [
+      { label: 'Guides', href: "/blog" },
       { label: t('footer.resources.faqs'), href: "/faqs" },
       { label: t('footer.resources.calculator'), href: "/price-analysis" },
       { label: t('nav.projects'), href: "/projects" }
