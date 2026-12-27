@@ -6562,3 +6562,7 @@ nav>div {
     height: 0;
   }
 }
+/* FAQ answers stay in the HTML for search engines, hidden until opened */
+[data-slot="accordion-content"][data-state="closed"] {
+  display: none;
+}

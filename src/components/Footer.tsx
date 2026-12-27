@@ -2,7 +2,7 @@
 
 import { useLanguage } from '@/contexts/LanguageContext';
 import { motion } from 'framer-motion';
-import { FaMapPin, FaPhone } from 'react-icons/fa';
+import { FaMapPin, FaWhatsapp } from 'react-icons/fa';
 import { SiFacebook, SiGmail, SiInstagram, SiLinkedin, SiX, SiYoutube } from 'react-icons/si';
 import Logo from './Logo';
 
@@ -11,7 +11,7 @@ const Footer = () => {
 
   const socialLinks = [
     { icon: <SiFacebook className="h-5 w-5" />, href: "https://www.facebook.com/profile.php?id=61555014011252", label: t('footer.social.facebook') },
-    { icon: <SiX className="h-5 w-5" />, href: "https://x.com/i/flow/login?redirect_after_login=%2Fsimplyprefab", label: t('footer.social.twitter') },
+    { icon: <SiX className="h-5 w-5" />, href: "https://x.com/simplyprefab", label: t('footer.social.twitter') },
     { icon: <SiInstagram className="h-5 w-5" />, href: "https://www.instagram.com/simplyprefab/", label: t('footer.social.instagram') },
     { icon: <SiLinkedin className="h-5 w-5" />, href: "https://www.linkedin.com/company/prefabulous-homez-llp/", label: t('footer.social.linkedin') },
     { icon: <SiYoutube className="h-5 w-5" />, href: "https://www.youtube.com/@simplyprefab/", label: t('footer.social.youtube') }
@@ -22,16 +22,19 @@ const Footer = () => {
       { label: t('footer.company.aboutUs'), href: "/about" },
       { label: t('footer.company.ourStory'), href: "/about" },
       { label: t('footer.company.careers'), href: "/careers" },
-      { label: t('footer.company.press'), href: "/blog" }
+      { label: 'Privacy Policy', href: "/privacy-policy" },
+      { label: 'Terms & Conditions', href: "/terms-and-conditions" },
+      { label: 'Refund Policy', href: "/refund-policy" }
     ],
     [t('footer.services.title')]: [
       { label: t('footer.services.prefabHomes'), href: "/models" },
+      { label: 'Terrace Floor Extension', href: "/services/terrace-floor-extension" },
+      { label: 'Materials & Finishes', href: "/products" },
       { label: t('footer.services.customDesign'), href: "/services/architecture-design" },
       { label: t('footer.services.consultation'), href: "/contact" },
       { label: t('footer.services.support'), href: "/faqs" }
     ],
     [t('footer.resources.title')]: [
-      { label: t('footer.resources.blog'), href: "/blog" },
       { label: t('footer.resources.faqs'), href: "/faqs" },
       { label: t('footer.resources.calculator'), href: "/price-analysis" },
       { label: t('nav.projects'), href: "/projects" }
@@ -39,6 +42,11 @@ const Footer = () => {
   };
 
   const offices = [
+    {
+      country: 'India',
+      company: 'Prefabulous Homez LLP',
+      address: t('footer.contact.address')
+    },
     {
       country: t('footer.offices.singapore.country'),
       company: t('footer.offices.singapore.company'),
@@ -97,16 +105,18 @@ const Footer = () => {
                 </a>
               </div>
               <div className="flex items-center">
-                <FaPhone
+                <FaWhatsapp
                   className="h-4 w-4 mr-3 flex-shrink-0"
                   style={{ color: '#FB921D' }}
                 />
                 <a
-                  href="tel:+918179601941"
+                  href="https://wa.me/916366823426"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="hover:underline"
                   style={{ color: 'rgba(255, 255, 255, 0.8)' }}
                 >
-                  +91 81796 01941
+                  WhatsApp +91 63668 23426
                 </a>
               </div>
             </div>

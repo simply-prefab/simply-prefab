@@ -1,12 +1,11 @@
-import { Metadata } from 'next'
-import WallPanelsPage from '@/pages/services/WallPanelsPage'
+import { pageMeta } from '@/lib/seo'
+import WallPanelsPage from '@/views/services/WallPanelsPage'
 
-export const metadata: Metadata = {
-  title: 'Prefab Wall Panels (AAC & Fiber Cement)',
-  description:
-    'Lightweight, fast-install prefab wall panels for homes and commercial buildings. Supply and installation by SimplyPrefab.',
-  alternates: { canonical: '/services/wall-panels' },
-}
+export const metadata = pageMeta(
+  "/services/wall-panels",
+  "Prefab Wall Panels (AAC & Fiber Cement)",
+  "Lightweight, fast-install prefab wall panels for homes and commercial buildings. Supply and installation by SimplyPrefab.",
+)
 
 // Force dynamic rendering to access context providers
 export const dynamic = 'force-dynamic'

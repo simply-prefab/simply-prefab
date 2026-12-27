@@ -9,6 +9,7 @@ const routes = [
   '/why-simplyprefab',
   '/services',
   '/services/turnkey-prefab',
+  '/services/terrace-floor-extension',
   '/services/prefab-penthouse',
   '/services/wall-panels',
   '/services/upvc-windows',
@@ -25,7 +26,6 @@ const routes = [
   '/projects',
   '/price-analysis',
   '/faqs',
-  '/blog',
   '/careers',
   '/contact',
   '/privacy-policy',
@@ -34,17 +34,14 @@ const routes = [
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date()
   return [
     ...routes.map((path) => ({
       url: `${BASE}${path}`,
-      lastModified: now,
       changeFrequency: 'monthly' as const,
       priority: path === '' ? 1 : path.startsWith('/services') || path.startsWith('/models') ? 0.8 : 0.6,
     })),
     ...products.map((p) => ({
       url: `${BASE}/products/${p.id}`,
-      lastModified: now,
       changeFrequency: 'monthly' as const,
       priority: 0.6,
     })),

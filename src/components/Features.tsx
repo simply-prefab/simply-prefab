@@ -342,12 +342,11 @@ const Features = () => {
           >
             {t('features.trustedByTitle')}
           </h3>
-          <div className="grid md:grid-cols-4 gap-8 text-center">
+          <div className="grid md:grid-cols-3 gap-8 text-center">
                   {[
-              { number: "1000+", label: t('features.stats.happyCustomers'), icon: "👥" },
-              { number: "90%", label: t('features.stats.customerSatisfaction'), icon: "⭐" },
+              { number: "100+", label: t('features.stats.happyCustomers'), icon: "👥" },
               { number: "10+", label: t('features.stats.citiesCovered'), icon: "🏙️" },
-              { number: "10+", label: t('features.stats.yearsExperience'), icon: "🏆" }
+              { number: "2012", label: t('features.stats.yearsExperience'), icon: "🏆" }
             ].map((stat, index) => (
               <motion.div
                 key={index}

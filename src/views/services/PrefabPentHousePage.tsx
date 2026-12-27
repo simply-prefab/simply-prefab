@@ -76,7 +76,7 @@ export default function PrefabPentHousePage() {
     { feature: t('prefabPentHouse.specifications.bathrooms'), value: '3-6 premium bathrooms' },
     { feature: t('prefabPentHouse.specifications.balconies'), value: 'Multiple with city/nature views' },
     { feature: t('prefabPentHouse.specifications.parking'), value: '2-4 covered parking spaces' },
-    { feature: t('prefabPentHouse.specifications.constructionTime'), value: '6-8 months' },
+    { feature: t('prefabPentHouse.specifications.constructionTime'), value: 'From 60 days' },
     { feature: t('prefabPentHouse.specifications.warranty'), value: '10 years structural' }
   ];
 
@@ -180,6 +180,12 @@ export default function PrefabPentHousePage() {
                 style={{ color: '#666' }}
               >
                 {t('prefabPentHouse.heroDescription')}
+              </p>
+              <p className="mb-6" style={{ color: '#666' }}>
+                Looking for a simple extra floor?{' '}
+                <a href="/services/terrace-floor-extension" className="font-semibold underline" style={{ color: '#C55A00' }}>
+                  See terrace floor extensions
+                </a>
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button
@@ -583,10 +589,10 @@ export default function PrefabPentHousePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
-              { icon: IndianRupee, number: '30%', label: t('prefabPentHouse.stats.costSavings') },
-              { icon: Clock, number: '60%', label: t('prefabPentHouse.stats.fasterConstruction') },
-              { icon: Home, number: '50+', label: t('prefabPentHouse.stats.penthousesBuilt') },
-              { icon: Users, number: '100%', label: t('prefabPentHouse.stats.clientSatisfaction') }
+              { icon: IndianRupee, number: '10 Years', label: 'Structural Warranty' },
+              { icon: Clock, number: '60 Days', label: 'Timeline Starts From' },
+              { icon: Home, number: '100+', label: 'Projects Completed' },
+              { icon: Users, number: '2012', label: 'Working Since' }
             ].map((stat, index) => (
               <Card
                 key={index}

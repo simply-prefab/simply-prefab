@@ -277,12 +277,7 @@ export default function MEPSolutionsPage() {
   ];
 
   const certifications = [
-    { name: t('mepSolutions.certifications.igbc.name'), description: t('mepSolutions.certifications.igbc.description') },
-    { name: t('mepSolutions.certifications.bee.name'), description: t('mepSolutions.certifications.bee.description') },
     { name: t('mepSolutions.certifications.is.name'), description: t('mepSolutions.certifications.is.description') },
-    { name: t('mepSolutions.certifications.ce.name'), description: t('mepSolutions.certifications.ce.description') },
-    { name: t('mepSolutions.certifications.ul.name'), description: t('mepSolutions.certifications.ul.description') },
-    { name: t('mepSolutions.certifications.leed.name'), description: t('mepSolutions.certifications.leed.description') }
   ];
 
   return (
@@ -331,13 +326,13 @@ export default function MEPSolutionsPage() {
                     className="text-2xl font-bold"
                     style={{ color: '#FB921D' }}
                   >
-                    50%
+                    100+
                   </div>
                   <div
                     className="text-sm"
                     style={{ color: '#666' }}
                   >
-                    {t('mepSolutions.stats.energySavings')}
+                    Projects Completed
                   </div>
                 </div>
                 <div className="text-center">
@@ -345,13 +340,13 @@ export default function MEPSolutionsPage() {
                     className="text-2xl font-bold"
                     style={{ color: '#FB921D' }}
                   >
-                    24/7
+                    1 Year
                   </div>
                   <div
                     className="text-sm"
                     style={{ color: '#666' }}
                   >
-                    {t('mepSolutions.stats.smartMonitoring')}
+                    Workmanship Warranty
                   </div>
                 </div>
                 <div className="text-center">
@@ -359,13 +354,13 @@ export default function MEPSolutionsPage() {
                     className="text-2xl font-bold"
                     style={{ color: '#FB921D' }}
                   >
-                    10+
+                    2012
                   </div>
                   <div
                     className="text-sm"
                     style={{ color: '#666' }}
                   >
-                    {t('mepSolutions.stats.yearWarranty')}
+                    Working Since
                   </div>
                 </div>
               </div>

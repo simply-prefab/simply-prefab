@@ -76,17 +76,17 @@ export const enTranslations = {
 
   // Hero Section
   hero: {
-    title: "Build Your Dream Home with Sustainable Prefab Solutions",
-    subtitle: "Experience the future of construction with our eco-friendly, cost-effective prefab homes. 50% faster construction, 24% cost savings, 100% sustainable.",
+    title: "Turnkey Prefab and Steel Structure Homes in India",
+    subtitle: "SimplyPrefab builds prefab homes, terrace floors, penthouses and commercial buildings using mild steel structures and lightweight wall panels. 100+ projects completed across India since 2012.",
     cta1: "Explore Home Models",
     cta2: "Calculate Costs",
     backgroundVideoAlt: "Sustainable prefab home construction process"
     ,
     cards: {
       sustainable: {
-        title: "100% Sustainable",
-        subtitle: "Eco-Friendly Materials",
-        description: "Built with recycled steel, sustainable wood, and energy-efficient systems for a greener future."
+        title: "Less Site Waste",
+        subtitle: "Steel and Panel Construction",
+        description: "Steel structures and ready-made panels need less water, sand and curing on site."
       },
       savings: {
         title: "Save up to 24%",
@@ -96,11 +96,11 @@ export const enTranslations = {
       speed: {
         title: "50% Faster",
         subtitle: "Quick Construction",
-        description: "Complete your dream home in weeks, not months, with our streamlined prefab process."
+        description: "Prefab parts are made off-site and assembled at your location, which shortens the construction period."
       }
     },
     stats: {
-      homesBuilt: "Homes Built",
+      homesBuilt: "Projects Completed",
       costSavings: "Cost Savings",
       lessWaste: "Less Waste"
     }
@@ -117,21 +117,21 @@ export const enTranslations = {
     whyCustomersTitle: "Why Customers Choose SimplyPrefab",
     trustedByTitle: "Trusted by Homeowners Across India",
     stats: {
-      happyCustomers: "Happy Customers",
+      happyCustomers: "Projects Completed",
       customerSatisfaction: "Customer Satisfaction",
       citiesCovered: "Cities Covered",
-      yearsExperience: "Years Experience"
+      yearsExperience: "Working Since"
     },
     cta: {
       title: "Ready to Build Your Dream Home?",
-      description: "Join homeowners across India who chose transparent, quality-assured, and sustainable prefab construction.",
+      description: "Share your floor plan and site location to discuss your prefab project with our team.",
       schedule: "Schedule Consultation",
     },
     items: {
       safeTransaction: {
-        title: "Safe Money Transaction",
-        description: "Milestone-based payments with advance. Pay balance only as verified work progresses.",
-        details: "Milestone-based payments ensure your money is safe and work is completed to satisfaction"
+        title: "Clear Payment Terms",
+        description: "Payment terms are agreed mutually before work starts.",
+        details: "Payment stages are written into your quotation, so both sides know what is due and when."
       },
       transparency: {
         title: "Absolute Transparency",
@@ -144,9 +144,9 @@ export const enTranslations = {
         details: "Multi-stage quality inspections ensure superior construction standards"
       },
       zeroDelays: {
-        title: "Less Delays",
-        description: "Zero tolerance for delays",
-        details: "Strict timeline adherence with penalty clauses for contractor delays"
+        title: "Planned Timeline",
+        description: "From 60 days, depending on project size and location.",
+        details: "The timeline is agreed before work starts, based on project size, location and payments."
       }
     },
     benefits: {
@@ -157,8 +157,8 @@ export const enTranslations = {
       },
       faster: {
         title: "50% Faster",
-        value: "6-9 months",
-        description: "Complete construction timeline"
+        value: "From 60 days",
+        description: "Depending on project size and location"
       },
       quality: {
         title: "Quality Assured",
@@ -168,7 +168,7 @@ export const enTranslations = {
       warranty: {
         title: "10 Year Warranty",
         value: "Structural",
-        description: "Complete peace of mind"
+        description: "Plus 1-year workmanship warranty"
       }
     },
     cost: {
@@ -192,8 +192,8 @@ export const enTranslations = {
       description: "Flexible designs that can be tailored to your specific needs and preferences."
     },
     support: {
-      title: "24/7 Support",
-      description: "Round-the-clock customer support throughout your construction journey."
+      title: "Project Support",
+      description: "Our team supports you from planning to handover."
     }
   },
 
@@ -378,7 +378,7 @@ export const enTranslations = {
           category: "Sustainable Design",
           description: "Eco-friendly and energy-efficient architectural solutions",
           features: {
-            leedCompliance: "LEED/IGBC compliance",
+            leedCompliance: "Energy-efficient planning",
             passiveSolar: "Passive solar design",
             naturalVentilation: "Natural ventilation",
             greenMaterials: "Green building materials"
@@ -793,8 +793,8 @@ export const enTranslations = {
       },
 
       certifications: {
-        title: "Certifications & Standards",
-        subtitle: "Our MEP solutions meet international quality and safety standards",
+        title: "Standards We Follow",
+        subtitle: "Electrical and plumbing work planned to Indian Standards",
 
         igbc: {
           name: "IGBC Certified",
@@ -871,19 +871,19 @@ export const enTranslations = {
       features: {
         completeSolution: {
           title: "Complete Construction Solution",
-          description: "From foundation to finishing, we handle every aspect of your prefab home construction"
+          description: "From steel structure to finishing, one team handles your prefab building"
         },
         fasterDelivery: {
           title: "Faster Delivery",
-          description: "Complete construction in 8-12 weeks compared to traditional 12-18 months"
+          description: "From 60 days, depending on project size, location and payments"
         },
         fixedPrice: {
-          title: "Fixed Price Guarantee",
-          description: "No hidden costs or price escalations. One transparent price for everything"
+          title: "Clear Quotation",
+          description: "A detailed quotation lists the scope, exclusions and payment stages before work starts"
         },
         warranty: {
           title: "10 Year Warranty",
-          description: "Comprehensive warranty on structural components and construction quality"
+          description: "SimplyPrefab gives a 10-year structural warranty and a 1-year workmanship warranty. Materials also carry their manufacturer's warranty."
         },
         projectManagement: {
           title: "Expert Project Management",
@@ -891,7 +891,7 @@ export const enTranslations = {
         },
         qualityCertified: {
           title: "Quality Certified",
-          description: "All constructions meet international standards and local building codes"
+          description: "ISO certified quality management"
         }
       },
 
@@ -906,7 +906,7 @@ export const enTranslations = {
         },
         sitePreparation: {
           title: "Site Preparation",
-          description: "Foundation work and site preparation for prefab module installation"
+          description: "The site is cleared and handed over. Civil and foundation work is extra unless your quotation includes it"
         },
         manufacturing: {
           title: "Manufacturing",
@@ -1187,7 +1187,7 @@ export const enTranslations = {
     },
     contact: {
       title: "Contact Info",
-      address: "123 Green Street, Eco City, India 500001",
+      address: "Apurupa Towers, 3rd Floor, Road No. 36, Jubilee Hills, Hyderabad, Telangana 500034",
       email: "Projects@simplyprefab.com"
     },
     social: {
@@ -1305,9 +1305,9 @@ export const enTranslations = {
     },
 
     headOffice: {
-      title: "Head Office",
-      location: "Singapore",
-      area: "2 Kallang Avenue, #05-08, Ct Hub",
+      title: "India Office",
+      location: "Apurupa Towers, 3rd Floor, Road No. 36",
+      area: "Jubilee Hills, Hyderabad, Telangana 500034",
       action: "Get Directions"
     },
 
@@ -1315,7 +1315,7 @@ export const enTranslations = {
       title: "Working Hours",
       weekdays: "Monday - Saturday: 10 AM - 6 PM",
       sunday: "Sunday: Closed",
-      description: "Schedule a visit anytime",
+      description: "Book a paid consultation",
       action: "Book Appointment"
     },
 
@@ -1352,7 +1352,7 @@ export const enTranslations = {
 
     finalCta: {
       title: "Ready to Start Your Project?",
-      description: "Join hundreds of satisfied customers who chose sustainable prefab solutions for their dream homes.",
+      description: "Share your floor plan, site location and total area to get started.",
       getQuote: "Get Quote",
       viewProjects: "View Projects"
     }
@@ -1363,7 +1363,7 @@ export const enTranslations = {
   about: {
     badge: "About SimplyPrefab",
     title: "Building Tomorrow's Homes Today",
-    description: "India's pioneering turnkey prefab construction company, dedicated to revolutionizing the way people build homes through sustainable, affordable, and rapid construction solutions.",
+    description: "SimplyPrefab is a turnkey prefab construction company working across India since 2012. Our India office is in Jubilee Hills, Hyderabad. We build homes, terrace floors, farmhouses, hostels, warehouses and offices using mild steel structures and prefab panels. We have completed 100+ projects, and every structure carries a 10-year structural warranty.",
 
     stats: {
       projects: {
@@ -1375,8 +1375,8 @@ export const enTranslations = {
         label: "Expert Team Members"
       },
       experience: {
-        number: "15+",
-        label: "Years Experience"
+        number: "2012",
+        label: "Working Since"
       },
       savings: {
         number: "24%",
@@ -1395,7 +1395,7 @@ export const enTranslations = {
       point1: "Complete turnkey solutions from design to handover, eliminating the hassle of coordinating multiple contractors.",
       point2: "Advanced prefab technology that reduces construction time by up to 50% compared to traditional methods.",
       point3: "Eco-friendly materials and processes that minimize environmental impact while maintaining structural integrity.",
-      point4: "Transparent pricing with no hidden costs, ensuring you know exactly what you're paying for from day one.",
+      point4: "Clear written quotations, with scope and exclusions listed before work starts.",
       imageAlt: "Sustainable prefab construction"
     },
 
@@ -1411,7 +1411,7 @@ export const enTranslations = {
       },
       timeEfficiency: {
         title: "Time Efficiency",
-        description: "Our prefab construction methods deliver your dream home in half the time of traditional construction, without compromising quality or durability."
+        description: "Prefab parts are made off-site and assembled at your location, which shortens the construction period compared with brick and concrete work."
       },
       Turnkey: {
         title: "Turnkey Prefab Construction",
@@ -1430,7 +1430,7 @@ export const enTranslations = {
       "2018": "Introduced advanced eco-friendly prefab technologies",
       "2020": "Expanded services to include commercial and industrial projects",
       "2022": "Achieved ISO certification for quality management systems",
-      "2024": "Launched India's first fully integrated prefab solution platform"
+      "2024": "Continued to expand turnkey prefab projects across India"
     },
 
     leadership: {
@@ -1460,7 +1460,7 @@ export const enTranslations = {
 
     cta: {
       title: "Ready to Build Your Dream Home?",
-      description: "Join hundreds of satisfied customers who chose sustainable, affordable prefab solutions. Experience India's first-of-its-kind turnkey prefab construction company.",
+      description: "Share your floor plan and site location to discuss your prefab project with our team.",
       viewProjects: "View Projects",
       scheduleCall: "Schedule a Call"
     }
@@ -1506,12 +1506,12 @@ export const enTranslations = {
         description: "Complete end-to-end prefab construction solutions from design to handover. We manage everything so you don't have to worry about a thing.",
         features: [
           'Complete project management',
-          'Fixed timeline delivery',
+          'Timeline agreed before work starts',
           'Quality assured construction',
           'Turnkey solutions',
         ],
         price: 'From ₹1800/sq ft',
-        timeline: '8-12 months',
+        timeline: "From 60 days",
       },
       prefabPenthouse: {
         title: 'Prefab PentHouse',
@@ -1523,7 +1523,7 @@ export const enTranslations = {
           'Energy efficient',
         ],
         price: 'From ₹45 Lakhs',
-        timeline: '6-9 months',
+        timeline: "From 60 days",
       },
       wallPanels: {
         title: 'Wall Panels',
@@ -1575,12 +1575,12 @@ export const enTranslations = {
       },
       waterProofing: {
         title: 'Water Proofing',
-        description: 'Complete waterproofing solutions to protect your home from water damage. Premium materials with 20-year warranty for complete peace of mind.',
+        description: "Multi-layer waterproofing for roofs, terraces and panel joints.",
         features: [
-          '20 year warranty',
           'Premium materials',
           'Expert installation',
           'All-weather protection',
+          '1-year workmanship warranty',
         ],
         price: 'From ₹120/sq ft',
         timeline: '1-2 weeks',
@@ -1622,14 +1622,14 @@ export const enTranslations = {
         'Sustainable materials and eco-friendly construction practices',
         'Comprehensive warranty and post-construction support',
         'Transparent pricing with no hidden costs',
-        'Proven track record with 500+ successful projects',
+        'Proven track record with 100+ successful projects',
       ],
     },
 
     // CTA Section
     cta: {
       heading: 'Ready to Start Your Project?',
-      description: 'Get a free consultation and detailed quote for your prefab construction project',
+      description: "Book a paid consultation and get a detailed quotation. The fee is adjusted against your project if you confirm.",
       downloadBrochure: 'Download Brochure',
     },
   },
@@ -2183,12 +2183,12 @@ export const enTranslations = {
         timeline: "2 months"
       },
       34: {
-        title: "Vizag College 3rd Floor Terrace - Sanketthika",
+        title: "Vizag Polytechnic College 6th Floor Extension",
         location: "Vizag",
         completedDate: "2024",
         area: "2500 sq ft roof, 3000 sq ft wall",
         units: "1 Building",
-        description: "3rd floor college terrace with modern construction and classroom facilities.",
+        description: "6th floor extension for a polytechnic college using sandwich wall panels, 14 ft high, 6,000 sq ft.",
         features: {
           0: "College terrace",
           1: "3rd floor",
@@ -2268,12 +2268,12 @@ export const enTranslations = {
     stats: {
       questionsAnswered: "Questions Answered",
       support: {
-        value: "24/7",
-        label: "Support Available"
+        value: "10 AM - 6 PM",
+        label: "Monday to Saturday"
       },
       resolution: {
-        value: "98%",
-        label: "Query Resolution"
+        value: "100+",
+        label: "Projects Completed"
       },
       responseTime: {
         value: "24 to 48 hrs",
@@ -2324,7 +2324,7 @@ export const enTranslations = {
       },
       5: {
         question: "Does SimplyPrefab operate pan-India?",
-        answer: "Yes, we offer Prefab construction solutions pan-India. Our team of experts can help you with your prefab construction project anywhere in the country. Get in touch with us at +91-8179 601 941 to learn more about our services in your region."
+        answer: "Yes, we take up projects across India. The minimum project size is 600 sq ft, and 1,000 sq ft or more is preferred. Some locations need a larger project, so share your site location and total area first. WhatsApp us on +91 63668 23426."
       },
       6: {
         question: "Why should I choose prefab construction?",
@@ -2348,11 +2348,11 @@ export const enTranslations = {
       },
       11: {
         question: "What is the cost per square foot for prefab construction?",
-        answer: "The cost per sqft cannot be fixed as it depends on various factors including location, customization level, materials chosen, finishes, and specific client needs. We recommend our customers to take consultation from our team of experts, which will help you in decision making and provide accurate cost estimates based on your specific project."
+        answer: "There is no fixed rate. Cost depends on the scope (ground floor, G+1 or terrace), materials, finishes and location. Share your floor plan with dimensions and book a paid consultation to get a detailed quotation."
       },
       12: {
         question: "Are consultations from SimplyPrefab chargeable?",
-        answer: "Yes, consultations are chargeable. However, the consultation fee will be adjusted in the project cost at the time of site handover, making it a zero-cost service for serious clients who proceed with the project."
+        answer: "Yes. Consultations are paid. If you confirm your project with us, the consultation fee is adjusted against the project value."
       },
       13: {
         question: "What is the maximum height for non-load-bearing walls?",
@@ -2829,7 +2829,7 @@ export const enTranslations = {
   whySimplyPrefab: {
     badge: "Why Choose SimplyPrefab?",
     heroTitle: "Building Trust, One Home at a Time",
-    heroSubtitle: "Discover why over 5,000 families chose SimplyPrefab for their dream homes. Experience unmatched transparency, quality, and peace of mind in construction.",
+    heroSubtitle: "100+ projects completed across India since 2012, with clear quotations, agreed payment terms and a 10-year structural warranty.",
     heroCta: "Start Your Journey",
     viewWork: "View Our Work",
 
@@ -2838,14 +2838,14 @@ export const enTranslations = {
 
     mainFeatures: {
       safeTransaction: {
-        title: "Safe Money Transaction",
-        description: "No Advance. Contractor is paid only once the work is complete",
-        details: "Our milestone-based payment system ensures your money is completely safe. You only pay when work is completed to your satisfaction, with escrow protection and insurance backing.",
+        title: "Clear Payment Terms",
+        description: "Payment terms are agreed mutually before work starts",
+        details: "Payment stages are discussed and written into your quotation before work starts, so both sides know what is due and when.",
         benefits: {
-          milestonePayments: "Milestone-based payments only",
-          escrowProtection: "Escrow account protection",
-          insurance: "Full insurance coverage",
-          moneyBack: "Money-back guarantee"
+          milestonePayments: "Payment stages agreed in advance",
+          escrowProtection: "Written quotation",
+          insurance: "Scope and exclusions listed",
+          moneyBack: "Consultation fee adjusted against your project"
         }
       },
       transparency: {
@@ -2854,10 +2854,10 @@ export const enTranslations = {
         details: "Experience complete transparency with real-time project tracking, detailed cost breakdowns, and regular photo updates. Our digital platform keeps you informed every step of the way.",
         benefits: {
           realTimeTracking: "Real-time project tracking",
-          dailyUpdates: "Daily photo updates",
+          dailyUpdates: "Site photo updates",
           costBreakdown: "Detailed cost breakdown",
           materialTracking: "Live material tracking",
-          digitalAccess: "24/7 digital access"
+          digitalAccess: "Updates on WhatsApp and email"
         }
       },
       qualityControl: {
@@ -2873,14 +2873,14 @@ export const enTranslations = {
         }
       },
       zeroDelays: {
-        title: "Less Delays",
-        description: "Zero tolerance for delays",
-        details: "Our advanced project management system and prefab manufacturing process eliminates common construction delays, with penalty clauses for any contractor delays.",
+        title: "Planned Timeline",
+        description: "From 60 days, depending on project size and location",
+        details: "Your timeline is agreed before work starts. It depends on project size, site location and payments being made on schedule.",
         benefits: {
-          zeroTolerance: "Zero tolerance for delays",
+          zeroTolerance: "Timeline agreed before work starts",
           scheduling: "Advanced scheduling system",
           weatherIndependent: "Weather-independent manufacturing",
-          guaranteed: "Guaranteed completion dates"
+          guaranteed: "Stage-by-stage work plan"
         }
       }
     },
@@ -2897,27 +2897,27 @@ export const enTranslations = {
       fastDelivery: {
         title: "Fast Delivery",
         description: "50% faster than traditional construction",
-        stats: "6-9 Months Total Time"
+        stats: "From 60 days"
       },
       warranty: {
-        title: "Warranty & Support",
-        description: "10-year structural warranty with lifetime support",
-        stats: "24/7 Customer Care"
+        title: "Warranty",
+        description: "10-year structural warranty",
+        stats: "Plus 1-year workmanship warranty"
       },
       ecoFriendly: {
         title: "Eco-Friendly",
-        description: "50% less waste, 100% sustainable materials",
-        stats: "Carbon Neutral Construction"
+        description: "Less water, dust and debris on site than brick and concrete work",
+        stats: "Less Site Waste"
       },
       certified: {
         title: "Certified Quality",
-        description: "ISO certified with international standards",
-        stats: "90% Customer Satisfaction"
+        description: "ISO certified quality management",
+        stats: "ISO 9001"
       },
       customerFirst: {
         title: "Customer First",
         description: "Dedicated project manager for each home",
-        stats: "1000+ Happy Families"
+        stats: "100+ Projects Completed"
       }
     },
 
@@ -3244,10 +3244,10 @@ export const enTranslations = {
   prefabPentHouse: {
     badge: "Premium Luxury Living",
     heroTitle: "Prefab Penthouses",
-    heroDescription: "Experience the pinnacle of luxury living with our prefabricated penthouses. Combining architectural brilliance, construction efficiency, and sustainable design to create exclusive high-end spaces that epitomize modern elegance.",
+    heroDescription: "Add a penthouse or an extra floor on your existing building with a mild steel structure and lightweight wall panels. We handle the work from structure to finishing.",
     cta: "Explore Luxury Living",
-    startingFrom: "Starting from",
-    startingPrice: "₹8 Cr+",
+    startingFrom: "Pricing",
+    startingPrice: "Based on size and finishes",
 
     coreFeaturesTitle: "Redefining Luxury Living",
     coreFeaturesSubtitle: "A harmonious blend of artistry and functionality, offering homeowners the opportunity to reside in exclusive, high-end spaces that epitomize modern elegance and comfort.",
@@ -3398,7 +3398,7 @@ export const enTranslations = {
     badge: "Turnkey Solutions",
     heroTitle: "Turnkey Prefab",
     heroTitleHighlight: "Construction",
-    heroDescription: "Turnkey prefab construction represents a transformative approach to building.",
+    heroDescription: "One team handles your building from steel structure to finishing: walls, roofing with waterproofing, doors, windows, electrical, plumbing, tiles and painting. Civil and foundation work is outside our standard scope.",
     cta: "Get Started Today"
   },
 
@@ -4053,13 +4053,13 @@ export const enTranslations = {
     featuresSection: {
       badge: "Why Choose Us",
       title: "Premium Waterproofing Excellence",
-      subtitle: "Advanced technology, expert application, and guaranteed results for complete peace of mind."
+      subtitle: "Multi-layer systems applied by an experienced team."
     },
 
     features: {
       warranty: {
-        title: "20 Year Warranty",
-        description: "Long-term protection guarantee on all waterproofing solutions"
+        title: "Workmanship Warranty",
+        description: "1-year workmanship warranty, plus the material manufacturer's warranty"
       },
       quickApplication: {
         title: "Quick Application",
@@ -4113,17 +4113,17 @@ export const enTranslations = {
     },
 
     statsSection: {
-      title: "Trusted by Homeowners Across India"
+      title: "Our Track Record"
     },
 
     stats: {
       homesProtected: {
-        number: "5000+",
-        label: "Homes Protected"
+        number: "100+",
+        label: "Projects Completed"
       },
       warranty: {
-        number: "20+",
-        label: "Years Warranty"
+        number: "1 Year",
+        label: "Workmanship Warranty"
       },
       successRate: {
         number: "99%",
@@ -4137,8 +4137,8 @@ export const enTranslations = {
 
     cta: {
       title: "Protect Your Home Today",
-      description: "Don't wait for water damage to occur. Get professional waterproofing solutions with our holistic approach - from foundation to roof, with guaranteed results and long-term protection.",
-      primaryButton: "Get Free Assessment",
+      description: "Don't wait for water damage. Talk to us about waterproofing your roof, terrace or panel joints.",
+      primaryButton: "Get a Quote",
       secondaryButton: "View All Services"
     }
   },
@@ -4182,7 +4182,7 @@ export const enTranslations = {
       fullName: "Full Name",
       fullNamePlaceholder: "Enter your full name",
       mobileNumber: "Mobile/WhatsApp Number",
-      mobilePlaceholder: "+91 8179601941",
+      mobilePlaceholder: "+91 XXXXX XXXXX",
       emailAddress: "Email Address",
       emailPlaceholder: "your.email@example.com",
       location: "Location/City",
@@ -4330,11 +4330,11 @@ export const enTranslations = {
       },
       howMuchSave: {
         question: "How much can I save with prefab construction?",
-        answer: "Prefab homes typically cost 20-30% less than traditional construction. For example, a 1000 sq ft prefab home starts from ₹15-20 lakhs, while traditional construction might cost ₹20-25 lakhs. The cost savings come from efficient manufacturing processes, reduced labor costs, shorter construction timelines, and minimal material waste."
+        answer: "Savings depend on the design, materials, site and finishes. Prefab construction can reduce labour, site waste and construction time compared with brick and concrete work. Share your floor plan with dimensions and book a paid consultation to get a detailed quotation."
       },
       constructionTime: {
         question: "How long does the construction process take?",
-        answer: "The total timeline for a prefab home is typically 4-8 months, which includes design (2-4 weeks), manufacturing (6-10 weeks), and on-site assembly (2-3 days). This is significantly faster than traditional construction which can take 12-18 months. The exact timeline depends on the complexity of the design, size of the home, and local permit processing times."
+        answer: "Allow at least 60 days. The exact timeline depends on the project size, site location and payments being made on schedule."
       },
       materialQuality: {
         question: "What quality of materials does SimplyPrefab use?",
@@ -4350,23 +4350,23 @@ export const enTranslations = {
       },
       buildingCodes: {
         question: "Do prefab homes meet local building codes?",
-        answer: "Yes, all our homes meet or exceed local building codes and safety standards. Prefab homes require the same building permits as traditional construction. We assist with the permit application process and provide all necessary structural drawings and certifications. Our designs comply with local building codes, and we work with local authorities to ensure smooth approval."
+        answer: "Structures are designed for the project and site. Approvals and permits are the client's responsibility, so please check the requirements with your local authority before starting."
       },
       basePrice: {
         question: "What's included in the base price?",
-        answer: "Our quotes include manufacturing, delivery, and basic installation. Additional costs may include site preparation, foundation work, utilities connection, landscaping, and any premium finishes or customizations you choose. We provide detailed cost breakdowns upfront so you know exactly what to expect. There are no hidden costs with SimplyPrefab."
+        answer: "A turnkey project covers the steel structure, walls, roofing with waterproofing, doors, windows, painting, electrical, plumbing, sanitary fittings, tiles and false ceiling. Civil and foundation work, transport, unloading and lifting are extra unless your quotation includes them."
       },
       financing: {
         question: "Do you offer financing options?",
-        answer: "Yes, most banks and financial institutions provide home loans for prefab homes similar to traditional construction loans. We work with several banks that understand prefab construction and can provide construction-to-permanent financing. Some lenders offer special rates for energy-efficient homes. We can connect you with our preferred lenders and help with the loan application process."
+        answer: "You can apply to a bank for a project loan, and we help with the required documents. Approval and terms are decided by the lender."
       },
       warranty: {
         question: "What warranty comes with the home?",
-        answer: "We provide a comprehensive 10-year structural warranty and 2-year warranty on systems and finishes. All materials and workmanship are covered. Most structural components come with 10-25 year warranties. This ensures your investment is protected and you have peace of mind for years to come."
+        answer: "SimplyPrefab gives a 10-year structural warranty and a 1-year workmanship warranty. Materials also carry their manufacturer's warranty."
       },
       ecoFriendly: {
         question: "Are prefab buildings eco-friendly?",
-        answer: "Yes, prefab buildings are eco-friendly because they generate less construction waste, use energy-efficient materials, and often have a lower carbon footprint compared to traditional construction. The factory-controlled environment minimizes material waste and reduces environmental impact. We use sustainable materials and all homes can meet green building certifications like IGBC or LEED."
+        answer: "Yes, prefab buildings are eco-friendly because they generate less construction waste, use energy-efficient materials, and often have a lower carbon footprint compared to traditional construction. The factory-controlled environment minimizes material waste and reduces environmental impact."
       },
       extremeWeather: {
         question: "Can prefab buildings withstand extreme weather conditions?",
@@ -4374,11 +4374,11 @@ export const enTranslations = {
       },
       panIndia: {
         question: "Does SimplyPrefab operate pan-India?",
-        answer: "Yes, we offer Prefab construction solutions pan-India. Our team of experts can help you with your prefab construction project anywhere in the country. Get in touch with us at +91-8179 601 941 to learn more about our services in your region."
+        answer: "Yes, we take up projects across India. The minimum project size is 600 sq ft, and 1,000 sq ft or more is preferred. Some locations need a larger project, so share your site location and total area first. WhatsApp us on +91 63668 23426."
       },
       consultationCharge: {
         question: "Are consultations from SimplyPrefab chargeable?",
-        answer: "Yes, consultations are chargeable. However, the consultation fee will be adjusted in the project cost at the time of site handover, making it a zero-cost service for serious clients who proceed with the project."
+        answer: "Yes. Consultations are paid. If you confirm your project with us, the consultation fee is adjusted against the project value."
       }
     },
 

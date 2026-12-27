@@ -1,6 +1,6 @@
 'use client'
 
-import { ArrowRight, Building2, CheckCircle, Clock, IndianRupee, Download, Droplets, Home, Layers, Palette, RectangleHorizontal, Zap } from 'lucide-react';
+import { Building, ArrowRight, Building2, CheckCircle, Clock, IndianRupee, Download, Droplets, Home, Layers, Palette, RectangleHorizontal, Zap } from 'lucide-react';
 import Link from 'next/link';
 import { ImageWithFallback } from '@/components/figma/ImageWithFallback';
 import { Badge } from '@/components/ui/badge';
@@ -27,8 +27,25 @@ export default function ServicesPage() {
       image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop',
       price: t('servicesPage.services.turnkeyPrefabConstruction.price'),
       timeline: t('servicesPage.services.turnkeyPrefabConstruction.timeline'),
-      link: '/services/turnkey-prefab-construction',
+      link: '/services/turnkey-prefab',
       gradient: 'linear-gradient(135deg, #FB921D, #E67E0F)'
+    },
+    {
+      id: 'terrace-floor-extension',
+      title: 'Terrace Floor Extension',
+      description: 'Add a complete floor on your existing terrace with a mild steel structure and lightweight wall panels.',
+      icon: Building,
+      features: [
+        'Mild steel structure',
+        'Prefab wall panels',
+        'Roof waterproofing',
+        '10-year structural warranty',
+      ],
+      image: '/images/terrace/terrace-extension-steel-frame-wall-panels.webp',
+      price: 'On quotation',
+      timeline: 'From 60 days',
+      link: '/services/terrace-floor-extension',
+      gradient: 'linear-gradient(135deg, #FB921D, #C55A00)'
     },
     {
       id: 'prefab-penthouse',
@@ -129,7 +146,7 @@ export default function ServicesPage() {
       image: 'https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?w=600&h=400&fit=crop',
       price: t('servicesPage.services.waterProofing.price'),
       timeline: t('servicesPage.services.waterProofing.timeline'),
-      link: '/services/water-proofing',
+      link: '/services/waterproofing',
       gradient: 'linear-gradient(135deg, #C55A00, #8B6F47)'
     }
   ];

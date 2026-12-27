@@ -137,7 +137,7 @@ const ProductsListPage = () => {
             className="text-base sm:text-lg md:text-xl mb-6 md:mb-8 px-2"
             style={{ color: 'rgba(255, 255, 255, 0.9)' }}
           >
-            Experience India's first-of-its-kind turnkey prefab construction solutions.
+            Share your floor plan and site location to get started.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
             <Link href="/projects" className="w-full sm:w-auto">
