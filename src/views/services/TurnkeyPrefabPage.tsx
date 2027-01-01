@@ -24,7 +24,7 @@ import {
   Leaf
 } from 'lucide-react';
 
-const TurnkeyPrefabPage = () => {
+const TurnkeyPrefabPage = ({ children }: { children?: React.ReactNode }) => {
   const { t } = useLanguage();
   const { openPopup } = useExpertConsultation();
 
@@ -537,6 +537,8 @@ const TurnkeyPrefabPage = () => {
           </div>
         </div>
       </section>
+
+      {children}
 
       {/* Statistics Section */}
       <section 

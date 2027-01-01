@@ -63,6 +63,7 @@ const Navigation = () => {
       label: t('nav.more'),
       href: '#',
       submenu: [
+        { label: 'Guides', href: '/blog' },
         { label: t('nav.faqs'), href: '/faqs' },
         { label: t('nav.careers'), href: '/careers' },
         { label: t('nav.contact'), href: '/contact' },
