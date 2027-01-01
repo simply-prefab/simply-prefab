@@ -876,11 +876,11 @@ export const teTranslations = {
         },
         manufacturing: {
           title: "Manufacturing",
-          description: "Precision manufacturing of your prefab modules in our controlled facility"
+          description: "Steel sections and wall panels are prepared to match your approved drawings"
         },
         installation: {
           title: "Installation & Assembly",
-          description: "Expert installation and assembly of prefab modules at your site"
+          description: "The mild steel structure is welded on site, then the walls and roof are fixed"
         },
         finishing: {
           title: "Finishing & Handover",
